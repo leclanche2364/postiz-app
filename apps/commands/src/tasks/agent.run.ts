@@ -10,6 +10,8 @@ export class AgentRun {
     describe: 'Run the agent',
   })
   async agentRun() {
-    console.log(await this._agentGraphService.createGraph('hello', true));
+    // TODO: Fix this - createGraph method doesn't exist on AgentGraphService
+    // console.log(await this._agentGraphService.createGraph('hello', true));
+    console.log('Agent run command - method needs to be fixed');
   }
 }
